@@ -9,26 +9,37 @@ title: Simón Pedro González
   <div style="flex: 1; min-width: 200px;">
     <h1 style="margin: 0 0 0.5rem 0;">Simón Pedro González</h1>
     <p style="margin: 0;">
-      Fulbright Scholar (2024–26) • M.S. in Artificial Intelligence @ University of Utah, USA<br>
-      Software  Engineer with experience in scientific computing, web platforms, and unsupervised ML<br>
-      Bachelor in Computer Science (2022) @ National University of San Juan, Argentina<br>
+      Ph.D. Student in Computing (Artificial Intelligence) @ University of Utah, USA<br>
+      Fulbright Scholar (2024–26) • M.S. in Computing (AI) (2026) @ University of Utah<br>
+      B.S. in Computer Science (2021) @ National University of San Juan, Argentina<br>
     </p>
     <p>
       <b>Contact:</b> &nbsp;
       <b><a href="mailto:simon.pedro.g@gmail.com">simon.pedro.g@gmail.com</a></b> &nbsp; • &nbsp;
       <b><a href="https://github.com/simonpedrogonzalez" target="_blank">GitHub</a></b> &nbsp; • &nbsp;
       <b><a href="https://www.linkedin.com/in/simon-pedro-gonzalez-70990a21a" target="_blank">LinkedIn</a></b><br>
-      <b>CV</b>: &nbsp; <b><a href="/cv_simon_gonzalez_1.pdf">1 page</a></b> · <b><a href="/cv_simon_gonzalez_3.pdf">3 pages</a></b> &nbsp;
+      <b><a href="/assets/CV-1-page.pdf">CV</a></b>
     </p>
   </div>
 </div>
 
 ## About
 
-- I'm a software engineer from Argentina, currently pursuing a Master's in Artificial Intelligence at the University of Utah as a Fulbright Scholar.
-- I have experience in scientific computing and unsupervised machine learning, with a focus on building data analysis tools for astronomy research.
-- I'm currently interested in open science initiatives, anomaly detection, spatial data analysis, and reinforcement learning.
-- Previously, I worked as a technical lead on web projects at <a href="https://www.linkedin.com/company/folcode/" target="_blank"> Folcode</a> and <a href="https://www.linkedin.com/company/bridgenext/" target="_blank">BridgeNext</a>.
+- I'm a Ph.D. student in Computing (AI) at the University of Utah, advised by <a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a>, working on algorithms and machine learning for scientific data.
+- My current work focuses on ML-based detection and diagnosis of calibration errors in radio-interferometric data, in collaboration with <a href="https://tanmoylaskar.github.io/" target="_blank">Tanmoy Laskar</a> (Physics & Astronomy).
+- I'm also interested in multidimensional distribution distances, spatial scan statistics, anomaly detection, spatial data analysis, and scalable scientific computing.
+- Previously, I developed open-source scientific software for astronomical data analysis, and worked for 5+ years as a software engineer and technical lead at <a href="https://www.linkedin.com/company/bridgenext/" target="_blank">Bridgenext</a> (formerly <a href="https://www.linkedin.com/company/folcode/" target="_blank">Folcode</a>).
+
+## Research
+
+---
+
+<h3 style="margin: 0;">Accelerating Radio Interferometry Error Detection with AI</h3>
+<p style="margin: 4px 0 0;">
+  Machine-learning–based pipelines for the automated detection and diagnosis of calibration errors in radio-interferometric observations, combining simulated observations and machine learning. <br>
+  <b>Collaborators</b>: <b><a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a></b> (Kahlert School of Computing) • <b><a href="https://tanmoylaskar.github.io/" target="_blank">Tanmoy Laskar</a></b> (Department of Physics & Astronomy), University of Utah.<br>
+  <b>My role</b>: Research Assistant (Jan 2026 – Present).
+</p>
 
 ## Projects
 
