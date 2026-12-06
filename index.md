@@ -47,7 +47,7 @@ title: Simón Pedro González
 <h3 style="margin: 0;">Geospatial Intelligence for Reducing Preventable Trauma Deaths</h3>
 <p style="margin: 4px 0 0;">
   Trauma patients sometimes die because critical resources, like blood, advanced EMS care, or transport, can't reach them in time, especially in rural areas. This project combines road, traffic, terrain, and EMS data to estimate realistic response times across Utah, and uses a simulation of the EMS system to test where resources should be placed. The first use case is Utah's prehospital blood transfusion program.<br>
-  <b>Collaborators</b>: <b><a href="https://medicine.utah.edu/faculty/teresa-maria-bell" target="_blank">Teresa Bell</a></b> • <b><a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a></b> • <b><a href="https://faculty.utah.edu/u0918933-XIAOYUE_CATHY_LIU/hm/index.hml" target="_blank">Cathy Liu</a></b> • <b>Rebecca Richards-Steed</b> • <b>Bo Wang</b> • <b>Yong Ye</b>, University of Utah.<br>
+  <b>Collaborators</b>: <b><a href="https://medicine.utah.edu/faculty/teresa-maria-bell" target="_blank">Teresa Bell</a></b> • <b><a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a></b> • <b><a href="https://faculty.utah.edu/u0918933-XIAOYUE_CATHY_LIU/hm/index.hml" target="_blank">Cathy Liu</a></b> • <b><a href="https://scholar.google.com/citations?user=_vdgwGkAAAAJ&hl=en" target="_blank">Rebecca Richards-Steed</a></b> • <b><a href="https://scholar.google.com/citations?user=heOUDM4AAAAJ&hl=en" target="_blank">Bo Wang</a></b> • <b>Yong Ye</b>, University of Utah.<br>
   <b>My role</b>: Visualization and user interface for the system (Aug 2026 – Present).
 </p>
 
