@@ -18,7 +18,8 @@ title: Simón Pedro González
       <b><a href="mailto:simon.pedro.g@gmail.com">simon.pedro.g@gmail.com</a></b> &nbsp; • &nbsp;
       <b><a href="https://github.com/simonpedrogonzalez" target="_blank">GitHub</a></b> &nbsp; • &nbsp;
       <b><a href="https://www.linkedin.com/in/simon-pedro-gonzalez-70990a21a" target="_blank">LinkedIn</a></b><br>
-      <b><a href="/assets/CV-1-page.pdf">CV</a></b>
+      <b><a href="/assets/CV.pdf" target="_blank">CV</a></b> &nbsp; • &nbsp;
+      <b><a href="/assets/Resume.pdf" target="_blank">Resume</a></b>
     </p>
   </div>
 </div>
@@ -26,8 +27,8 @@ title: Simón Pedro González
 ## About
 
 - I'm a Ph.D. student in Computing (AI) at the University of Utah, advised by <a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a>, working on algorithms and machine learning for scientific data.
-- My current work focuses on ML-based detection and diagnosis of calibration errors in radio-interferometric data, in collaboration with <a href="https://tanmoylaskar.github.io/" target="_blank">Tanmoy Laskar</a> (Physics & Astronomy).
-- I'm also interested in multidimensional distribution distances, spatial scan statistics, anomaly detection, spatial data analysis, and scalable scientific computing.
+- My current work focuses on ML-based detection and diagnosis of calibration errors in radio-interferometric data, co-advised by <a href="https://tanmoylaskar.github.io/" target="_blank">Tanmoy Laskar</a> (Physics & Astronomy).
+- I'm interested in multidimensional distribution distances, spatial scan statistics, anomaly detection, spatial data analysis, and scalable scientific computing.
 - Previously, I developed open-source scientific software for astronomical data analysis, and worked for 5+ years as a software engineer and technical lead at <a href="https://www.linkedin.com/company/bridgenext/" target="_blank">Bridgenext</a> (formerly <a href="https://www.linkedin.com/company/folcode/" target="_blank">Folcode</a>).
 
 ## Research
@@ -36,12 +37,21 @@ title: Simón Pedro González
 
 <h3 style="margin: 0;">Accelerating Radio Interferometry Error Detection with AI</h3>
 <p style="margin: 4px 0 0;">
-  Machine-learning–based pipelines for the automated detection and diagnosis of calibration errors in radio-interferometric observations, combining simulated observations and machine learning. <br>
-  <b>Collaborators</b>: <b><a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a></b> (Kahlert School of Computing) • <b><a href="https://tanmoylaskar.github.io/" target="_blank">Tanmoy Laskar</a></b> (Department of Physics & Astronomy), University of Utah.<br>
+  Radio telescope data has to be calibrated before it can be turned into images, and calibration errors are often found by hand. We simulate radio-interferometric observations with known, controlled calibration errors, and use the resulting labeled data to train models that detect and classify these errors automatically. Funded by a CosmicAI Seed Grant; poster at the 249th AAS Meeting (Jan 2027).<br>
+  <b>Advisors</b>: <b><a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a></b> (Kahlert School of Computing) • <b><a href="https://tanmoylaskar.github.io/" target="_blank">Tanmoy Laskar</a></b> (Department of Physics & Astronomy), University of Utah.<br>
   <b>My role</b>: Research Assistant (Jan 2026 – Present).
 </p>
 
-## Projects
+---
+
+<h3 style="margin: 0;">Geospatial Intelligence for Reducing Preventable Trauma Deaths</h3>
+<p style="margin: 4px 0 0;">
+  Trauma patients sometimes die because critical resources, like blood, advanced EMS care, or transport, can't reach them in time, especially in rural areas. This project combines road, traffic, terrain, and EMS data to estimate realistic response times across Utah, and uses a simulation of the EMS system to test where resources should be placed. The first use case is Utah's prehospital blood transfusion program.<br>
+  <b>Collaborators</b>: <b>Teresa Bell</b> • <b><a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a></b> • <b>Cathy Liu</b> • <b>Rebecca Richards-Steed</b> • <b>Bo Wang</b> • <b>Yong Ye</b>, University of Utah.<br>
+  <b>My role</b>: Visualization and user interface for the system (Aug 2026 – Present).
+</p>
+
+## Research Software Projects
 
 ---
 
