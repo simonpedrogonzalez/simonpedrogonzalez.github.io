@@ -15,7 +15,7 @@ title: Simón Pedro González
     </p>
     <p>
       <b>Contact:</b> &nbsp;
-      <b><a href="mailto:simon.pedro.g@gmail.com">simon.pedro.g@gmail.com</a></b> &nbsp; • &nbsp;
+      <b><a href="mailto:simon.g@utah.edu">simon.g@utah.edu</a></b> &nbsp; • &nbsp;
       <b><a href="https://github.com/simonpedrogonzalez" target="_blank">GitHub</a></b> &nbsp; • &nbsp;
       <b><a href="https://www.linkedin.com/in/simon-pedro-gonzalez-70990a21a" target="_blank">LinkedIn</a></b><br>
       <b><a href="/assets/CV.pdf" target="_blank">CV</a></b> &nbsp; • &nbsp;
@@ -47,9 +47,11 @@ title: Simón Pedro González
 <h3 style="margin: 0;">Geospatial Intelligence for Reducing Preventable Trauma Deaths</h3>
 <p style="margin: 4px 0 0;">
   Trauma patients sometimes die because critical resources, like blood, advanced EMS care, or transport, can't reach them in time, especially in rural areas. This project combines road, traffic, terrain, and EMS data to estimate realistic response times across Utah, and uses a simulation of the EMS system to test where resources should be placed. The first use case is Utah's prehospital blood transfusion program.<br>
-  <b>Collaborators</b>: <b>Teresa Bell</b> • <b><a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a></b> • <b>Cathy Liu</b> • <b>Rebecca Richards-Steed</b> • <b>Bo Wang</b> • <b>Yong Ye</b>, University of Utah.<br>
+  <b>Collaborators</b>: <b><a href="https://medicine.utah.edu/faculty/teresa-maria-bell" target="_blank">Teresa Bell</a></b> • <b><a href="https://users.cs.utah.edu/~jeffp/" target="_blank">Jeff M. Phillips</a></b> • <b><a href="https://faculty.utah.edu/u0918933-XIAOYUE_CATHY_LIU/hm/index.hml" target="_blank">Cathy Liu</a></b> • <b>Rebecca Richards-Steed</b> • <b>Bo Wang</b> • <b>Yong Ye</b>, University of Utah.<br>
   <b>My role</b>: Visualization and user interface for the system (Aug 2026 – Present).
 </p>
+
+<div style="height: 2.5rem;"></div>
 
 ## Research Software Projects
 
